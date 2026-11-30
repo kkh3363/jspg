@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title><%= post.title %></title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>나의 블로그</h1>
+      <p>나의 이야기, 나의 생각들</p>
+      <a href="/new" class="btn">새 글 쓰기</a>
+    </header>
+    <main>
+      <h1><%= post.title %></h1>
+      <div class="post-content"><%= post.content %></div>
+      <div class="actions">
+        <a href="/" class="btn btn-secondary">목록으로</a>
+        <form action="/posts/<%= post.id %>/delete" method="POST">
+          <button type="submit" class="btn btn-danger">삭제</button>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2025 나의 블로그</p>
+    </footer>
+  </body>
+</html>

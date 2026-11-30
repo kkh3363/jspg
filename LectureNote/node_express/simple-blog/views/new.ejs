@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>새 글 쓰기</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>나의 블로그</h1>
+      <p>나의 이야기, 나의 생각들</p>
+    </header>
+    <main>
+      <h1>새 글 쓰기</h1>
+      <form action="/posts" method="POST">
+        <div class="form-group">
+          <input type="text" name="title" placeholder="제목" required />
+        </div>
+        <div class="form-group">
+          <textarea
+            name="content"
+            rows="6"
+            placeholder="내용"
+            required
+          ></textarea>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn">등록</button>
+          <a href="/" class="btn btn-secondary">취소</a>
+        </div>
+      </form>
+    </main>
+    <footer>
+      <p>&copy; 2025 나의 블로그</p>
+    </footer>
+  </body>
+</html>
