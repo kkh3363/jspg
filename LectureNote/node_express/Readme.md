@@ -1,0 +1,3 @@
+# 간단한 블로그 만들기....
+
+<img width="309" height="399" alt="image" src="https://github.com/user-attachments/assets/06cb84bb-1183-4d26-a3f4-565d74594f93" />
